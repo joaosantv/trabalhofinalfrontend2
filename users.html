@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuários</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="users.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <!-- Links funcionando porque está tudo na mesma pasta -->
+        <a href="index.html">Início</a>
+        <a href="users.html">Usuários</a>
+        <a href="products.html">Produtos</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Gerenciamento de Usuários</h1>
+
+    <h2>Adicionar Usuário</h2>
+
+    <form id="formUser">
+
+        <input id="firstName" placeholder="Nome">
+        <span class="error" id="errFirstName"></span>
+
+        <input id="lastName" placeholder="Sobrenome">
+        <span class="error" id="errLastName"></span>
+
+        <input id="email" placeholder="Email">
+        <span class="error" id="errEmail"></span>
+
+        <input id="age" type="number" placeholder="Idade">
+        <span class="error" id="errAge"></span>
+
+        <input id="photo" placeholder="URL da Foto (opcional)">
+        <span class="error" id="errPhoto"></span>
+
+        <button class="btn-add" type="submit">Adicionar Usuário</button>
+    </form>
+
+    <h2>Lista de Usuários</h2>
+    <div id="usersList"></div>
+</div>
+
+</body>
+</html>

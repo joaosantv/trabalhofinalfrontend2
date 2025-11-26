@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="products.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="users.html">Usuários</a>
+        <a href="products.html">Produtos</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Gerenciamento de Produtos</h1>
+
+    <h2>Adicionar Produto</h2>
+
+    <form id="formProduct">
+
+        <input id="title" placeholder="Título">
+        <span class="error" id="errTitle"></span>
+
+        <input id="description" placeholder="Descrição">
+        <span class="error" id="errDesc"></span>
+
+        <input id="price" type="number" placeholder="Preço">
+        <span class="error" id="errPrice"></span>
+
+        <input id="brand" placeholder="Marca">
+        <span class="error" id="errBrand"></span>
+
+        <input id="category" placeholder="Categoria">
+        <span class="error" id="errCategory"></span>
+
+        <input id="thumbnail" placeholder="URL da Foto (opcional)">
+        <span class="error" id="errThumb"></span>
+
+        <button class="btn-add" type="submit">Adicionar Produto</button>
+    </form>
+
+    <h2>Lista de Produtos</h2>
+    <div id="productsList"></div>
+</div>
+
+</body>
+</html>

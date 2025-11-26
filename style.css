@@ -1,0 +1,182 @@
+/* ------------------------------ */
+/*   teste 2 de eestilo      */
+/*   Feito para ficar bonito :)   */
+/* ------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0f0f0f; /* fundo dark */
+    color: #e2e2e2;      /* texto quase branco */
+}
+
+/* ------------------------------ */
+/* HEADER / NAV                   */
+/* ------------------------------ */
+
+header {
+    background: #1a1a1a;
+    padding: 15px;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav a {
+    color: #cfcfcf;
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff55;
+}
+
+/* ------------------------------ */
+/* CONTAINER                      */
+/* ------------------------------ */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+h1, h2 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* ------------------------------ */
+/* FORMULÁRIOS                    */
+/* ------------------------------ */
+
+form {
+    background: #181818;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #222;
+    box-shadow: 0 0 20px #00000040;
+}
+
+input {
+    background: #101010;
+    border: 1px solid #333;
+    padding: 12px;
+    border-radius: 8px;
+    color: #eee;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6a5acd;
+    box-shadow: 0 0 8px #6a5acd55;
+}
+
+/* ERROS */
+.error {
+    color: #ff5f5f;
+    font-size: 14px;
+}
+
+/* ------------------------------ */
+/* CARDS (USERS | PRODUCTS)       */
+/* ------------------------------ */
+
+.card {
+    background: #1a1a1a;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: 1px solid #262626;
+    box-shadow: 0 0 15px #00000050;
+}
+
+.card img {
+    width: 85px;
+    height: 85px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 0 8px #00000060;
+}
+
+/* ------------------------------ */
+/* BOTÕES                         */
+/* ------------------------------ */
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+/* Botão de adicionar (verde neon suave) */
+.btn-add {
+    background: #1e8f5f;
+    color: #fff;
+}
+
+.btn-add:hover {
+    background: #24a96e;
+    box-shadow: 0 0 12px #24a96e55;
+}
+
+/* Botão de remover (vermelho neon suave) */
+.btn-remove {
+    background: #b62828;
+    color: #fff;
+}
+
+.btn-remove:hover {
+    background: #d93434;
+    box-shadow: 0 0 12px #d9343455;
+}
+
+/* ------------------------------ */
+/* RESPONSIVIDADE                 */
+/* ------------------------------ */
+
+@media (max-width: 650px) {
+    nav a {
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        width: 120px;
+        height: 120px;
+    }
+}
